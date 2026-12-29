@@ -1,0 +1,3 @@
+[{"n":"Spice Courtyard","g":"Food","c":"#7a2e2a","d":"Restaurant menu and ordering","a":"Place sample order","items":[["Paneer tikka",240],["Veg biryani",220],["Gulab jamun",90]]},
+{"n":"CarePoint","g":"Health","c":"#1f5c56","d":"Clinic appointment booking","a":"Book sample visit","items":[["General check-up",400],["Dental cleaning",900],["Eye test",300]]},
+{"n":"Circuit Bazaar","g":"Shop","c":"#3b3a6b","d":"Electronics store with cart","a":"Check out sample cart","items":[["Soldering kit",799],["Sensor pack",549],["Multimeter",999]]}]
